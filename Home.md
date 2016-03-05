@@ -2,4 +2,10 @@ Welcome to the smiley-epsilon wiki!
 
 # Current Implemented Algorithms
 
-## The Bisection Method
+## Root finding for non-linear equations:
+
+1. Bisection Method
+2. False Position Method
+3. Secant Method
+4. Modified Secant Method
+5. Newton-Raphson Method
